@@ -66,3 +66,4 @@ Thanks to the MERN and Redux TailwindCSS communities for their amazing tools and
 ## Contact
 For any inquiries or issues, please contact [allsurej@gmail.com].
 
+# Dockerize-Hospital-Management-System-MERN-Stack
